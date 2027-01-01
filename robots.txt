@@ -1,1 +1,4 @@
 Sitemap: https://gjf-web.github.io/research-pages.xml
+Sitemap: https://gjf-web.github.io/sitemap.xml
+Sitemap: https://gjf-web.github.io/Jinfu-Gu-Research/sitemap.xml
+Sitemap: https://gjf-web.github.io/Jinfu-Gu-Research/papers.xml
